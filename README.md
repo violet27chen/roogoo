@@ -75,6 +75,12 @@
   <img src="欧易交易所界面.jpg" alt="欧易交易所界面展示" width="430" />
 </div>
 
+另外我又补了一张 `欧易` 里的 `ETH` 页面图，放在这里一起看会更直观一些：
+
+<div align="center">
+  <img src="ouyi_eth.png" alt="欧易 ETH 页面展示" width="430" />
+</div>
+
 这一步的意义很简单：等你后面到了 `Roogoo` 那边，不会卡在“我现在还没币、还没法充”的问题上。
 
 ---
