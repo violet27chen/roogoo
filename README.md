@@ -262,7 +262,8 @@ Roogoo 入口：
 
 ## 支持这个项目
 
-如果你觉得这个项目有用，感谢支持：
+如果你觉得这个项目有用，欢迎使用稳定币 `USDT` 捐款支持：
 
+- 币种：`USDT`
 - 捐款地址：`TJwAkFrdcjYUCnxyjiY1qBeR32me8bhfeA`
 - 网络：`TRC20`
